@@ -1,0 +1,6 @@
+{
+  "output_dir": "output",
+  "language": "Auto",
+  "ref_text": null,
+  "translated_text": "Hello, this is a voice cloning test with Qwen3 TTS."
+}

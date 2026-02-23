@@ -1,0 +1,12 @@
+{
+  "output_dir": "output",
+  "language": "en",
+  "speed": 1.0,
+  "temperature": 0.7,
+  "length_penalty": 1.0,
+  "repetition_penalty": 2.0,
+  "top_k": 50,
+  "top_p": 0.85,
+  "enable_text_splitting": true,
+  "translated_text": "Hello, this is a voice cloning test with XTTS."
+}
